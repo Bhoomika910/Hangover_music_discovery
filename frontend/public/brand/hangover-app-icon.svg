@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+<title id="title">HANGOVER app icon</title><desc id="desc">A minimal broken-groove sound symbol in the HANGOVER palette.</desc>
+<rect width="100%" height="100%" fill="#141D26"/>
+<g transform="translate(96.000 96.000) scale(2.500000)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M 25.238 27.854 A 53 53 0 0 1 107.939 93.637" stroke="#FED7B8" stroke-width="6"/>
+<path d="M 93.637 107.939 A 53 53 0 0 1 15.213 43.291" stroke="#E2E2D2" stroke-width="6"/>
+<path d="M 33.283 35.356 A 42 42 0 0 1 98.820 87.486" stroke="#FED7B8" stroke-width="5.5"/>
+<path d="M 87.486 98.820 A 42 42 0 0 1 25.339 47.589" stroke="#E2E2D2" stroke-width="5.5"/>
+<path d="M 41.328 42.858 A 31 31 0 0 1 89.700 81.335" stroke="#FED7B8" stroke-width="5"/>
+<path d="M 81.335 89.700 A 31 31 0 0 1 35.464 51.887" stroke="#E2E2D2" stroke-width="5"/>
+<path d="M 106.328 95.896 A 53 53 0 0 1 99.464 103.387" stroke="#C5155D" stroke-width="5"/>
+</g>
+</svg>
